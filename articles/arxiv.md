@@ -1,6 +1,6 @@
 # arXiv papers
 
-Last updated 2026-12-11 04:12 UTC · 22 papers across 3 topics.
+Last updated 2026-12-12 04:00 UTC · 22 papers across 3 topics.
 
 Search arXiv
 
